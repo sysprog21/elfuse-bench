@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798245070286,
+  "lastUpdate": 1798357224350,
   "repoUrl": "https://github.com/sysprog21/elfuse",
   "entries": {
     "Benchmarks": [
@@ -3646,6 +3646,234 @@ window.BENCHMARK_DATA = {
           {
             "name": "oci.python_ms",
             "value": 658.119,
+            "unit": "ms",
+            "extra": "median of 10 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "jserv@ccns.ncku.edu.tw",
+            "name": "Jim Huang",
+            "username": "jserv"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "18749b2c3350355e47ca7ef7d3d68021d1f3dd21",
+          "message": "Merge pull request #650 from xalestar/lazy-race\n\nKeep stored bytes in MAP_NORESERVE fills",
+          "timestamp": "2026-12-27T15:21:35+08:00",
+          "tree_id": "86a6fc1f9c444515539ea1f5690630c52d1f0393",
+          "url": "https://github.com/sysprog21/elfuse/commit/18749b2c3350355e47ca7ef7d3d68021d1f3dd21"
+        },
+        "date": 1798357224155,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "lmbench.lat_syscall.null",
+            "value": 0.0238,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.null (base)",
+            "value": 0.02385,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.read",
+            "value": 0.99015,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.read (base)",
+            "value": 0.9858,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.write",
+            "value": 1.0922,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.write (base)",
+            "value": 1.0952,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.stat",
+            "value": 2.3578,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.stat (base)",
+            "value": 2.3603,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.open",
+            "value": 13.24105,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_syscall.open (base)",
+            "value": 13.2864,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_proc.fork",
+            "value": 6711.01405,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_proc.fork (base)",
+            "value": 6610.8213,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_proc.exec",
+            "value": 7776.88575,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_proc.exec (base)",
+            "value": 7629.5651,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_fs.create",
+            "value": 52.7395,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_fs.create (base)",
+            "value": 52.74,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_fs.delete",
+            "value": 38.6635,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "lmbench.lat_fs.delete (base)",
+            "value": 38.5155,
+            "unit": "us",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.git_status_ms",
+            "value": 36.376,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.git_status_ms (base)",
+            "value": 36.5565,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.make_ms",
+            "value": 634.3125,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.make_ms (base)",
+            "value": 632.1055,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.python_startup_ms",
+            "value": 42.906,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.python_startup_ms (base)",
+            "value": 42.981,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.ripgrep_ms",
+            "value": 4271.8345,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.ripgrep_ms (base)",
+            "value": 4277.612,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.startup_ms",
+            "value": 20.0005,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.startup_ms (base)",
+            "value": 20.7965,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.zstd_ms",
+            "value": 70.4725,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "applications.zstd_ms (base)",
+            "value": 70.1285,
+            "unit": "ms",
+            "extra": "median of 6 rounds"
+          },
+          {
+            "name": "oci.c_compile_ms",
+            "value": 5763.128,
+            "unit": "ms",
+            "extra": "median of 10 samples"
+          },
+          {
+            "name": "oci.jvm_ms",
+            "value": 2965.945,
+            "unit": "ms",
+            "extra": "median of 10 samples"
+          },
+          {
+            "name": "oci.node_ms",
+            "value": 504.733,
+            "unit": "ms",
+            "extra": "median of 10 samples"
+          },
+          {
+            "name": "oci.python_ms",
+            "value": 652.003,
             "unit": "ms",
             "extra": "median of 10 samples"
           }
